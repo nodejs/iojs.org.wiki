@@ -1,4 +1,4 @@
-## Preamble: ## 
+## Preamble:
 
 It may be handy to provide an article on popular projects utilizing io.js (and also support from hosting services, version managers, etc.)
 
