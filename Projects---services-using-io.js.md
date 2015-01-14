@@ -4,7 +4,7 @@ It may be handy to provide an article on popular projects utilizing io.js (and a
 
 ## Hosting: ##
 
-- **[Heroku](https://heroku.com)**, using (`{engines: {"iojs": "1.0.1"}}`)
+- **[Heroku](https://heroku.com)**, using `{engines: {"iojs": "1.0.1"}}`
 
 ## Misc. ##
 
