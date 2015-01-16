@@ -1,10 +1,14 @@
 ## Preamble:
 
-It may be handy to provide an article on popular projects utilizing io.js (and also support from hosting services, version managers, etc.)
+It may be handy to provide an article on popular projects utilizing io.js (and also support from hosting services, version managers, etc.) There's not enough content collected to warrant a new page, but as soon as this list gets longer, we could convert it to appear on the site.
 
 ## Hosting: ##
 
 - **[Heroku](https://heroku.com)**, using `{engines: {"iojs": "1.0.1"}}`
+
+## CI: ##
+
+n/a
 
 ## Misc. ##
 
