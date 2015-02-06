@@ -24,3 +24,4 @@ node_js:
 ## Projects powered by io.js ##
 
 - [Atom](https://github.com/atom) (the hackable editor) by GitHub uses [their own fork](https://github.com/atom/node) of io.js
+- [NW.js](http://nwjs.io/) (previously known as "node-webkit") uses io.js
