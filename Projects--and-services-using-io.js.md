@@ -7,6 +7,7 @@ It may be handy to provide an article on popular projects utilizing io.js (and a
 - **[Heroku](https://heroku.com)**, using `{engines: {"iojs": "1.0.1"}}`
 
 ## CI: ##
+- **[Codeship](https://codeship.com)** supported [through nvm](https://codeship.com/documentation/languages/nodejs/#iojs)
 
 - **[Travis CI](https://travis-ci.com)**, supported [through nvm](http://docs.travis-ci.com/user/build-environment-updates/2015-02-03/#iojs_support)
 
