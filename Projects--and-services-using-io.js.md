@@ -5,6 +5,7 @@ It may be handy to provide an article on popular projects utilizing io.js (and a
 ## Hosting: ##
 
 - **[Heroku](https://heroku.com)**, using `{engines: {"iojs": "1.0.1"}}`
+- **[EvenNode](http://www.evennode.com)**, available through application settings
 
 ## CI: ##
 - **[Codeship](https://codeship.com)** supported [through nvm](https://codeship.com/documentation/languages/nodejs/#iojs)
